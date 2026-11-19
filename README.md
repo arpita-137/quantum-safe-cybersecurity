@@ -31,3 +31,8 @@ Implemented three single-qubit quantum gate experiments and analysed their resul
 
 ### Project Status
 Completed — November 2026.
+
+## Project Directory
+
+### 01. Quantum Foundations
+- [Project 01: Single-Qubit Experiments Using NumPy](01-quantum-foundations/Quantum_Project_01_Single_Qubit_Experiments.ipynb)
