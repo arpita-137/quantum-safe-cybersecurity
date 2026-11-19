@@ -1,4 +1,4 @@
-# quantum-safe-cybersecurity
+
 # Quantum-Safe Cybersecurity
 
 Exploring quantum computing, cryptography and cybersecurity through practical projects.
