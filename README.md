@@ -43,10 +43,54 @@ Explores multi-qubit quantum systems through mathematical representations and Py
 
 [View Project 02](02-multiple-quantum-systems/Quantum_Project_02_Two_Qubit_Systems_and_Entanglement.ipynb)
 
+### Project 03: Quantum Circuit Simulation Using Qiskit
+
+**Folder:** `03 — Quantum Circuit Simulation Using Qiskit`
+
+Introduces quantum circuit construction and simulation using Qiskit and its Aer simulator.
+
+**Concepts covered:**
+- Introduction to Qiskit
+- Quantum circuit creation
+- Pauli-X and Pauli-Z gates
+- Hadamard gate
+- Quantum measurement
+- CNOT gate
+- Bell state preparation
+- GHZ state preparation
+- Circuit depth and gate count
+- Quantum circuit visualisation
+
+[View Project 03](03%20%E2%80%94%20Quantum%20Circuit%20Simulation%20Using%20Qiskit/Quantum_Project_03_Quantum_Circuit_Simulation_Using_Qiskit.ipynb)
+
+### Project 04: Quantum Entanglement and Bell Inequality Using Qiskit
+
+**Folder:** `04-quantum-entanglement-bell-inequality`
+
+Explores quantum entanglement and investigates Bell inequality through quantum circuit simulations using Qiskit.
+
+**Concepts covered:**
+- Bell states
+- Quantum entanglement
+- Computational and measurement bases
+- Quantum state correlations
+- Measurement rotations using RY gates
+- CHSH inequality
+- Classical and quantum bounds
+- Calculation of the CHSH parameter
+- Visualisation of quantum correlations
+
+[View Project 04](04-quantum-entanglement-bell-inequality/Quantum_Project_04_Quantum_Entanglement_and_Bell_Inequality.ipynb)
+
 ## Technologies and Tools
 
 - Python
 - NumPy
+- Qiskit
+- Qiskit Aer
+- Matplotlib
+- Jupyter Notebook
+- Visual Studio Code
 - Google Colab
 - GitHub
 - IBM Quantum Learning
@@ -55,16 +99,22 @@ Explores multi-qubit quantum systems through mathematical representations and Py
 
 - [x] Single-qubit quantum systems
 - [x] Multiple-qubit quantum systems
-- [ ] Quantum circuits
-- [ ] Qiskit programming and simulation
+- [x] Quantum entanglement fundamentals
+- [x] Quantum circuit simulation using Qiskit
+- [x] Bell inequality and CHSH simulations
 - [ ] Quantum cryptography fundamentals
 - [ ] Post-quantum cryptography
-- [ ] Quantum-safe cybersecurity project
+- [ ] Cryptographic algorithm analysis
+- [ ] Integrated quantum-safe cybersecurity project
 
 ## Long-Term Goal
 
 To develop a practical understanding of how quantum computing impacts modern cryptography and cybersecurity, and explore the role of post-quantum cryptographic techniques in building quantum-resistant security systems.
 
+## Repository Status
+
+This repository is a work in progress. New projects, experiments, documentation, and research-based explorations will be added as I continue learning.
+
 ---
 
-*This repository is a work in progress and will be updated as I learn and develop new projects.*
+*Part of my learning journey into Quantum Computing and Quantum-Safe Cybersecurity.*
