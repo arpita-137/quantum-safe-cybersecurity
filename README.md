@@ -63,11 +63,11 @@ Introduces quantum circuit construction and simulation using Qiskit and its Aer 
 
 [View Project 03](03%20%E2%80%94%20Quantum%20Circuit%20Simulation%20Using%20Qiskit/Quantum_Project_03_Quantum_Circuit_Simulation_Using_Qiskit.ipynb)
 
-### Project 04: Quantum Entanglement and Bell Inequality Using Qiskit
+### Project 04: Quantum Entanglement and Bell Inequality
 
-**Folder:** `04-quantum-entanglement-bell-inequality`
+**Folder:** `04 - Quantum Entanglement and Bell Inequality`
 
-Explores quantum entanglement and investigates Bell inequality through quantum circuit simulations using Qiskit.
+Explores quantum entanglement and Bell inequality through quantum circuit simulations using Qiskit.
 
 **Concepts covered:**
 - Bell states
@@ -80,7 +80,7 @@ Explores quantum entanglement and investigates Bell inequality through quantum c
 - Calculation of the CHSH parameter
 - Visualisation of quantum correlations
 
-[View Project 04](04-quantum-entanglement-bell-inequality/Quantum_Project_04_Quantum_Entanglement_and_Bell_Inequality.ipynb)
+[View Project 04](04%20-%20Quantum%20Entanglement%20and%20Bell%20Inequality/Quantum_Entanglement_and_Bell_Inequality.ipynb)
 
 ## Technologies and Tools
 
@@ -113,7 +113,7 @@ To develop a practical understanding of how quantum computing impacts modern cry
 
 ## Repository Status
 
-This repository is a work in progress. New projects, experiments, documentation, and research-based explorations will be added as I continue learning.
+The first four foundational projects are completed. This repository is a work in progress and will continue to grow through new projects, experiments, documentation, and research-based explorations.
 
 ---
 
